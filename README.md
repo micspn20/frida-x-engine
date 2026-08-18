@@ -34,8 +34,8 @@ Python's `tkinter` module is also required for the JavaScript file selection dia
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
-cd REPOSITORY
+git clone https://github.com/micspn20/frida-x-engine.git
+cd frida-x-engine
 ```
 
 2. Install dependencies
