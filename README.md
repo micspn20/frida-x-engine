@@ -31,14 +31,20 @@ Python's `tkinter` module is also required for the JavaScript file selection dia
 
 ## Installation
 
-Clone the repository:
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/USERNAME/REPOSITORY.git
 cd REPOSITORY
 ```
 
-Run the script:
+2. Install dependencies
+
+```bash
+pip install -r requirements.txt 
+```
+
+3. Run the script:
 
 ```bash
 python main.py
